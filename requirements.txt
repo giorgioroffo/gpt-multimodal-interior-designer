@@ -1,0 +1,14 @@
+# Core dependencies for RoomStylistAI
+# Author: Dr Giorgio Roffo (2025-2026)
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# OpenAI API for GPT-4o-mini, DALL-E-3, and TTS
+openai>=2.0.0
+
+# Web interface (tested with 6.0.2)
+gradio>=6.0.0
+
+# Image processing (for PIL/Image)
+Pillow>=10.0.0
