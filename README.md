@@ -371,15 +371,6 @@ The `catalog.db` SQLite database contains an `items` table with:
 
 This project is for **educational purposes only**. Please respect OpenAI's usage policies and terms of service.
 
----
-
-## 🙏 Acknowledgments
-
-- OpenAI for GPT-4o-mini, DALL-E-3, and TTS APIs
-- Gradio team for the excellent web framework
-- The open-source Python community
-
----
 
 ## 📧 Contact
 
@@ -391,3 +382,11 @@ For questions or feedback about this educational project, please refer to the au
 
 *Remember: This is an educational project demonstrating LLM capabilities. Always use AI responsibly and ethically.*
 
+### 📚 Reference
+
+If you use this project in your research or find it helpful, please cite:
+
+```
+Roffo, G., 2024. Exploring advanced large language models with llmsuite. 
+arXiv preprint arXiv:2407.12036.
+```
